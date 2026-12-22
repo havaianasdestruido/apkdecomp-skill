@@ -23,7 +23,9 @@ jobs:
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.3.7"
+          # Float on the 3.3 series: runner images only ship the latest patch
+          # release, so an exact pin (e.g. 3.3.7) breaks when images rotate.
+          ruby-version: "3.3"
           bundler-cache: true
 
       - name: Set up Node.js
