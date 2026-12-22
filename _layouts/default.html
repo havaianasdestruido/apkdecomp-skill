@@ -14,7 +14,11 @@
     <meta property="og:image" content="{{ '/assets/img/social-card.png' | absolute_url }}">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="{{ '/assets/img/mark.svg' | relative_url }}" type="image/svg+xml">
+    {% if page.noindex %}
+    <meta name="robots" content="noindex">
+    {% else %}
     <link rel="canonical" href="{{ page.url | absolute_url }}">
+    {% endif %}
     <script>document.documentElement.classList.add('js');</script>
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
     <script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>

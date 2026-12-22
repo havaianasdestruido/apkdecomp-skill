@@ -150,6 +150,8 @@ The repository's GitHub Pages source must be **GitHub Actions**, not “Deploy f
 
 A custom domain requires coordinated changes to Jekyll `url`/`baseurl`, Docusaurus `url`/`baseUrl`, workflow environment, and usually a `CNAME`. Do not change only one generator.
 
+The production canonical host is `pato.is-a.dev`, kept in Jekyll `url` and Docusaurus `url`/`productionSiteUrl`. The project path `/apkdecomp-skill` is preserved by `baseurl` and the workflow's `SITE_BASEURL`; the domain is inherited from the account's user Pages site, so this repository must not set a `CNAME` (that would move the site to the domain root).
+
 ## Dependency updates
 
 Update Docusaurus packages together at compatible versions, then rebuild:

@@ -1,7 +1,7 @@
 const {themes: prismThemes} = require('prism-react-renderer');
 
 const repositoryUrl = 'https://github.com/havaianasdestruido/apkdecomp-skill';
-const productionSiteUrl = 'https://havaianasdestruido.github.io/apkdecomp-skill/';
+const productionSiteUrl = 'https://pato.is-a.dev/apkdecomp-skill/';
 const docsBaseUrl = process.env.DOCS_BASE_URL || '/docs/';
 const siteBaseUrl = process.env.SITE_BASEURL;
 const projectHomeUrl =
@@ -15,7 +15,7 @@ const config = {
   tagline: 'Choose the right layer. Verify the output.',
   favicon: 'img/favicon.svg',
 
-  url: 'https://havaianasdestruido.github.io',
+  url: 'https://pato.is-a.dev',
   baseUrl: docsBaseUrl,
   trailingSlash: true,
 
